@@ -3,15 +3,20 @@
 
 print("[farming] Begin Asuna-specific late changes...")
 
-function farming.asuna.register_decoration(crop, steps)
+function farming.asuna.register_decoration(crop, steps, alt_source)
     local biomes = asuna.features.crops[crop]
     if not biomes then
         return
     end
 
-    local decor = {}
-    for i = 0, (steps > 4 and 2 or 1) do
-        decor[i + 1] = "farming:" .. crop .. "_" .. (steps - i)
+    local decor
+    if alt_source then
+        decor = alt_source
+    else
+        decor = {}
+        for i = 0, (steps > 4 and 2 or 1) do
+            decor[i + 1] = "farming:" .. crop .. "_" .. (steps - i)
+        end
     end
 
     local chars = { crop:byte() }
@@ -57,7 +62,7 @@ farming.asuna.register_decoration("cucumber", 4)
 farming.asuna.register_decoration("eggplant", 4)
 farming.asuna.register_decoration("garlic", 5)
 farming.asuna.register_decoration("ginger", 5)
--- farming.asuna.register_decoration("grapes", 8)
+farming.asuna.register_decoration("grapes", 8, "farming:grapebush")
 farming.asuna.register_decoration("hemp", 7)
 -- No farming:kiwi_tree
 farming.asuna.register_decoration("lettuce", 5)
