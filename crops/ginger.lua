@@ -84,7 +84,7 @@ farming.registered_plants["farming:ginger"] = {
 
 -- mapgen
 
-core.register_decoration({
+farming.asuna.noop_register_decoration({
 	name = "farming:ginger_4",
 	deco_type = "simple",
 	place_on = {

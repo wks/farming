@@ -110,7 +110,7 @@ farming.registered_plants["farming:corn"] = {
 
 -- mapgen
 
-core.register_decoration({
+farming.asuna.noop_register_decoration({
 	deco_type = "simple",
 	place_on = {
 		"default:dirt_with_grass", "mcl_core:dirt_with_grass", "ethereal:prairie_dirt"

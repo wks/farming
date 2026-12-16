@@ -126,7 +126,7 @@ if farming.mapgen == "v6" then
 	spawn_on = {"default:dirt_with_grass"}
 end
 
-core.register_decoration({
+farming.asuna.noop_register_decoration({
 	deco_type = "simple",
 	place_on = spawn_on,
 	sidelen = 16,

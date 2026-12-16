@@ -152,7 +152,7 @@ farming.registered_plants["farming:pepper"] = {
 
 -- mapgen
 
-core.register_decoration({
+farming.asuna.noop_register_decoration({
 	deco_type = "simple",
 	place_on = {
 		"default:dirt_with_grass", "default:dirt_with_rainforest_litter",

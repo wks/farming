@@ -101,7 +101,7 @@ farming.registered_plants["farming:mint"] = {
 
 -- mapgen
 
-core.register_decoration({
+farming.asuna.noop_register_decoration({
 	deco_type = "simple",
 	place_on = {
 		"default:dirt_with_grass", "default:dirt_with_coniferous_litter",

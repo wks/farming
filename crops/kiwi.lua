@@ -226,7 +226,7 @@ end
 
 def.spawn_by = def.place_on
 
-core.register_decoration(def)
+farming.asuna.noop_register_decoration(def)
 
 -- compatibility
 

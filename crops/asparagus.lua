@@ -89,7 +89,7 @@ farming.registered_plants["farming:asparagus"] = {
 
 -- mapgen
 
-core.register_decoration({
+farming.asuna.noop_register_decoration({
 	name = "farming:asparagus_5",
 	deco_type = "simple",
 	place_on = {"default:dirt_with_grass", "mcl_core:dirt_with_grass",

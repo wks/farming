@@ -89,7 +89,7 @@ if farming.eth then
 	spawn_on = {"ethereal:prairie_dirt"}
 end
 
-core.register_decoration({
+farming.asuna.noop_register_decoration({
 	deco_type = "simple",
 	place_on = spawn_on,
 	sidelen = 16,

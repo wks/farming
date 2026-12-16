@@ -27,6 +27,9 @@ farming = {
 	translate = S
 }
 
+-- Load early Asuna-specific changes...
+dofile(farming.path .. "/asuna/asuna_early.lua")
+
 -- determine which sounds to use, default or mcl_sounds
 
 local function sound_helper(snd)
@@ -823,5 +826,8 @@ end
 if core.get_modpath("lucky_block") then
 	dofile(farming.path .. "/lucky_block.lua")
 end
+
+-- Load late Asuna-specific changes...
+dofile(farming.path .. "/asuna/asuna_late.lua")
 
 print("[MOD] Farming Redo loaded")
