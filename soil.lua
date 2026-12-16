@@ -168,7 +168,7 @@ core.register_abm({
 
 -- those darn weeds
 
-if core.settings:get_bool("farming_disable_weeds") ~= true then
+if core.settings:get_bool("farming_disable_weeds",true) ~= true then
 
 	local chance = tonumber(core.settings:get("farming_weeds_chance")) or 70
 
