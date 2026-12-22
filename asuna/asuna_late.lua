@@ -48,7 +48,7 @@ end
 
 farming.asuna.register_decoration("artichoke", 5)
 farming.asuna.register_decoration("asparagus", 5)
-farming.asuna.register_decoration("beans", 5)
+farming.asuna.register_decoration("beans", 5, "farming:beanbush")
 farming.asuna.register_decoration("beetroot", 5)
 farming.asuna.register_decoration("blackberry", 4)
 farming.asuna.register_decoration("blueberry", 4)
