@@ -1266,6 +1266,15 @@ core.register_craft({
 	}
 })
 
+core.register_craft( {
+	output = "farming:cotton 3",
+	recipe = {
+		{"farming:hemp_fibre"},
+		{"farming:hemp_fibre"},
+		{"farming:hemp_fibre"}
+	}
+})
+
 -- rolling pin
 
 core.register_craft({
