@@ -80,4 +80,27 @@ function farming.asuna.register_decoration(crop)
     }))
 end
 
+-- Call this to enable Kiwi trees decoration.
+function farming.asuna.register_kiwi_trees_decoration()
+    core.register_decoration(asuna.features.crops.kiwi.inject_decoration({
+        name = 'farming:kiwi_tree',
+        deco_type = 'schematic',
+        sidelen = 16,
+        noise_params = {
+            offset = 0,
+            scale = farming.kiwi,
+            spread = { x = 250, y = 250, z = 250 },
+            seed = 2,
+            octaves = 3,
+            persist = 0.66
+        },
+        y_max = 31000,
+        y_min = 5,
+        place_offset_y = 1,
+        schematic = farming.kiwi_vine,
+        flags = 'place_center_x, place_center_z',
+        rotation = 'random',
+    }))
+end
+
 print("[farming] End Asuna-specific late changes.")
